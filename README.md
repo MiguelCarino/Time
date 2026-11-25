@@ -24,6 +24,11 @@ Three sections:
 Everything persists in `localStorage` (format, pinned zones, your events). No
 server, no tracking. Absorbs the former **SimpleCountdown** app (`countdown.`).
 
+## Dependencies per platform
+
+Use: any current browser on Linux, macOS or Windows, nothing to install. To run a copy locally,
+serve this folder with `python3 -m http.server` and open http://localhost:8000/.
+
 ## Licensing
 
 **Mine — GNU Affero General Public License v3.0 or later.** Everything in this
