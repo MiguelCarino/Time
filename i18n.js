@@ -8,6 +8,7 @@
 
 const I18N = {
     es: {
+        "JavaScript licence information": "Información de licencias de JavaScript",
         "day {n}": "día {n}",
         "America": "América",
         "Arctic": "Ártico",
@@ -298,6 +299,7 @@ const I18N = {
         'Copy failed': 'Error al copiar',
     },
     'pt-BR': {
+        "JavaScript licence information": "Informações de licença do JavaScript",
         "day {n}": "dia {n}",
         "America": "América",
         "Arctic": "Ártico",
@@ -578,6 +580,7 @@ const I18N = {
         'Copy failed': 'Falha ao copiar',
     },
     ja: {
+        "JavaScript licence information": "JavaScriptのライセンス情報",
         "day {n}": "{n}日目",
         "America": "アメリカ大陸",
         "Arctic": "北極",
@@ -858,6 +861,7 @@ const I18N = {
         'Copy failed': 'コピーに失敗しました',
     },
     ru: {
+        "JavaScript licence information": "Сведения о лицензиях JavaScript",
         "day {n}": "день {n}",
         "America": "Америка",
         "Arctic": "Арктика",
