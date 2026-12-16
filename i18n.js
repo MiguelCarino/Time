@@ -8,6 +8,7 @@
 
 const I18N = {
     es: {
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.",
         "day {n}": "día {n}",
         "America": "América",
         "Arctic": "Ártico",
@@ -298,6 +299,7 @@ const I18N = {
         'Copy failed': 'Error al copiar',
     },
     'pt-BR': {
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.",
         "day {n}": "dia {n}",
         "America": "América",
         "Arctic": "Ártico",
@@ -578,6 +580,7 @@ const I18N = {
         'Copy failed': 'Falha ao copiar',
     },
     ja: {
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。",
         "day {n}": "{n}日目",
         "America": "アメリカ大陸",
         "Arctic": "北極",
@@ -858,6 +861,7 @@ const I18N = {
         'Copy failed': 'コピーに失敗しました',
     },
     ru: {
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.",
         "day {n}": "день {n}",
         "America": "Америка",
         "Arctic": "Арктика",
